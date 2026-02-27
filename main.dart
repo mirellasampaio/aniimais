@@ -1,0 +1,17 @@
+void main(){
+     String texto="Alo mundo!";
+     int numero =9999999988888888;
+     double n = 0.333333333333333333;
+     bool ativo = false;
+     var coisa = 10;//não tipada
+     dynamic tudo ="oi";
+
+     print(texto);
+     print(numero);
+     print("Real ="+n.toString());//Concatenação
+     print(ativo?"oi":"Tchau");//if ternário
+     print(coisa);
+     print(tudo);
+     tudo = 500;
+     print(tudo);
+}
